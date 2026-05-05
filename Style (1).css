@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --pink: #ff6f91;
+    --orange: #ff9671;
+    --yellow: #ffc75f;
+    --peach: #ffe5d9;
+    --dark: #333;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, var(--pink), var(--orange));
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero FIXED */
+.hero {
+    padding: 60px 40px;
+    background: linear-gradient(to right, var(--pink), var(--yellow));
+    color: white;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    background: white;
+    color: var(--pink);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn-outline {
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero-img img {
+    border-radius: 50%;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+section:nth-child(even) {
+    background: var(--peach);
+}
+
+/* Skills */
+.skill-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill-box div {
+    background: linear-gradient(45deg, var(--pink), var(--orange));
+    color: white;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+/* Lists */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+/* Contact */
+.social a {
+    margin: 10px;
+    text-decoration: none;
+    color: var(--pink);
+}
+
+/* Footer */
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 15px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
